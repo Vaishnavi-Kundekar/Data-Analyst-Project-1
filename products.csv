@@ -1,0 +1,769 @@
+﻿product_id,product_name,category,sub_category,brand,seller_id,selling_price,cost_price
+P0001,Headphones 1,Electronics,Headphones,Aarav,S0025,2693,1805
+P0002,Smartwatch 2,Electronics,Smartwatch,Urban Nest,S0150,3687,2151
+P0003,Power Bank 3,Electronics,Power Bank,Metro,S0084,2139,1765
+P0004,Headphones 4,Electronics,Headphones,Urban Nest,S0080,7048,4465
+P0005,Camera 5,Electronics,Camera,Metro,S0017,3432,2364
+P0006,Headphones 6,Electronics,Headphones,Vista,S0106,10090,5714
+P0007,Speakers 7,Electronics,Speakers,Vista,S0051,8294,6782
+P0008,Headphones 8,Electronics,Headphones,Orbit,S0145,2034,1162
+P0009,Headphones 9,Electronics,Headphones,Urban Nest,S0051,2595,1571
+P0010,Headphones 10,Electronics,Headphones,Kaveri,S0124,1539,864
+P0011,Power Bank 11,Electronics,Power Bank,Pearl,S0072,6437,4265
+P0012,Smartwatch 12,Electronics,Smartwatch,Metro,S0144,2990,2349
+P0013,Camera 13,Electronics,Camera,Vista,S0090,12555,10537
+P0014,Power Bank 14,Electronics,Power Bank,Nova,S0137,4263,2400
+P0015,Speakers 15,Electronics,Speakers,Orbit,S0042,1923,1310
+P0016,Smartwatch 16,Electronics,Smartwatch,Nova,S0081,5168,4192
+P0017,Speakers 17,Electronics,Speakers,Kaveri,S0149,3327,2477
+P0018,Camera 18,Electronics,Camera,Pearl,S0047,10138,5595
+P0019,Camera 19,Electronics,Camera,Aarav,S0089,13187,8526
+P0020,Camera 20,Electronics,Camera,Lotus,S0126,3978,2689
+P0021,Camera 21,Electronics,Camera,Vista,S0117,2092,1323
+P0022,Headphones 22,Electronics,Headphones,Urban Nest,S0066,5178,3811
+P0023,Camera 23,Electronics,Camera,Kaveri,S0100,3609,2946
+P0024,Speakers 24,Electronics,Speakers,Urban Nest,S0141,1561,1026
+P0025,Camera 25,Electronics,Camera,Vista,S0094,3475,2554
+P0026,Speakers 26,Electronics,Speakers,Aarav,S0127,12015,8466
+P0027,Headphones 27,Electronics,Headphones,Kaveri,S0127,7812,4695
+P0028,Camera 28,Electronics,Camera,Lotus,S0082,1666,1024
+P0029,Headphones 29,Electronics,Headphones,Zenith,S0092,8032,6046
+P0030,Headphones 30,Electronics,Headphones,Urban Nest,S0143,4752,2966
+P0031,Speakers 31,Electronics,Speakers,Aarav,S0009,1992,1156
+P0032,Smartwatch 32,Electronics,Smartwatch,Urban Nest,S0011,8948,6164
+P0033,Smartwatch 33,Electronics,Smartwatch,Urban Nest,S0138,5211,3006
+P0034,Headphones 34,Electronics,Headphones,Metro,S0079,3387,2448
+P0035,Camera 35,Electronics,Camera,Nova,S0036,3205,2025
+P0036,Power Bank 36,Electronics,Power Bank,Vista,S0054,2061,1321
+P0037,Camera 37,Electronics,Camera,Urban Nest,S0144,3961,3008
+P0038,Camera 38,Electronics,Camera,Vista,S0007,2152,1694
+P0039,Headphones 39,Electronics,Headphones,Kaveri,S0126,2473,1892
+P0040,Smartwatch 40,Electronics,Smartwatch,Lotus,S0136,2186,1413
+P0041,Power Bank 41,Electronics,Power Bank,Nova,S0135,14413,9556
+P0042,Camera 42,Electronics,Camera,Lotus,S0070,10296,8352
+P0043,Smartwatch 43,Electronics,Smartwatch,Pearl,S0032,8512,5345
+P0044,Speakers 44,Electronics,Speakers,Aarav,S0139,14707,8700
+P0045,Camera 45,Electronics,Camera,Zenith,S0013,2400,1529
+P0046,Speakers 46,Electronics,Speakers,Zenith,S0015,10321,8408
+P0047,Power Bank 47,Electronics,Power Bank,Nova,S0119,14061,9966
+P0048,Smartwatch 48,Electronics,Smartwatch,Aarav,S0110,2409,1744
+P0049,Smartwatch 49,Electronics,Smartwatch,Metro,S0093,1942,1159
+P0050,Speakers 50,Electronics,Speakers,Urban Nest,S0016,14386,8170
+P0051,Power Bank 51,Electronics,Power Bank,Kaveri,S0006,2592,1958
+P0052,Smartwatch 52,Electronics,Smartwatch,Pearl,S0084,3482,1921
+P0053,Camera 53,Electronics,Camera,Lotus,S0037,3639,2810
+P0054,Camera 54,Electronics,Camera,Orbit,S0074,3024,2429
+P0055,Speakers 55,Electronics,Speakers,Vista,S0107,11383,6511
+P0056,Smartwatch 56,Electronics,Smartwatch,Urban Nest,S0001,1974,1298
+P0057,Speakers 57,Electronics,Speakers,Orbit,S0108,1583,1154
+P0058,Smartwatch 58,Electronics,Smartwatch,Pearl,S0034,5388,3803
+P0059,Smartwatch 59,Electronics,Smartwatch,Orbit,S0072,14319,9514
+P0060,Power Bank 60,Electronics,Power Bank,Urban Nest,S0073,6297,4764
+P0061,Camera 61,Electronics,Camera,Orbit,S0035,11843,9649
+P0062,Camera 62,Electronics,Camera,Aarav,S0004,9239,5082
+P0063,Smartwatch 63,Electronics,Smartwatch,Vista,S0064,11456,7306
+P0064,Power Bank 64,Electronics,Power Bank,Nova,S0121,9206,7431
+P0065,Speakers 65,Electronics,Speakers,Zenith,S0106,7381,5398
+P0066,Camera 66,Electronics,Camera,Pearl,S0032,3234,2637
+P0067,Camera 67,Electronics,Camera,Orbit,S0003,2080,1750
+P0068,Camera 68,Electronics,Camera,Urban Nest,S0046,7032,3996
+P0069,Power Bank 69,Electronics,Power Bank,Nova,S0033,3117,2066
+P0070,Power Bank 70,Electronics,Power Bank,Pearl,S0131,1882,1045
+P0071,Smartwatch 71,Electronics,Smartwatch,Orbit,S0110,1510,911
+P0072,Headphones 72,Electronics,Headphones,Vista,S0127,14500,11299
+P0073,Camera 73,Electronics,Camera,Aarav,S0111,7029,4860
+P0074,Power Bank 74,Electronics,Power Bank,Zenith,S0046,1881,1318
+P0075,Camera 75,Electronics,Camera,Nova,S0057,1548,1067
+P0076,Speakers 76,Electronics,Speakers,Orbit,S0085,1507,918
+P0077,Power Bank 77,Electronics,Power Bank,Nova,S0013,5934,4374
+P0078,Smartwatch 78,Electronics,Smartwatch,Kaveri,S0005,6802,4833
+P0079,Camera 79,Electronics,Camera,Nova,S0145,9834,6729
+P0080,Smartwatch 80,Electronics,Smartwatch,Nova,S0066,10618,8846
+P0081,Speakers 81,Electronics,Speakers,Pearl,S0085,6738,4912
+P0082,Speakers 82,Electronics,Speakers,Zenith,S0063,2029,1289
+P0083,Power Bank 83,Electronics,Power Bank,Vista,S0064,7020,4329
+P0084,Power Bank 84,Electronics,Power Bank,Metro,S0127,11504,9304
+P0085,Camera 85,Electronics,Camera,Nova,S0113,8252,6023
+P0086,Power Bank 86,Electronics,Power Bank,Nova,S0031,8255,4930
+P0087,Speakers 87,Electronics,Speakers,Pearl,S0080,2838,2317
+P0088,Smartwatch 88,Electronics,Smartwatch,Metro,S0013,1546,1001
+P0089,Smartphone 89,Mobiles,Smartphone,Orbit,S0063,1064,902
+P0090,Charger 90,Mobiles,Charger,Aarav,S0040,1241,969
+P0091,Phone Case 91,Mobiles,Phone Case,Vista,S0143,1701,1372
+P0092,Charger 92,Mobiles,Charger,Kaveri,S0147,581,488
+P0093,Smartphone 93,Mobiles,Smartphone,Orbit,S0091,553,346
+P0094,Phone Case 94,Mobiles,Phone Case,Metro,S0027,40727,25620
+P0095,Charger 95,Mobiles,Charger,Pearl,S0099,519,382
+P0096,Earbuds 96,Mobiles,Earbuds,Kaveri,S0010,9384,7174
+P0097,Charger 97,Mobiles,Charger,Orbit,S0039,3150,2654
+P0098,Charger 98,Mobiles,Charger,Urban Nest,S0103,14491,9848
+P0099,Charger 99,Mobiles,Charger,Pearl,S0002,584,445
+P0100,Charger 100,Mobiles,Charger,Urban Nest,S0046,7708,4751
+P0101,Smartphone 101,Mobiles,Smartphone,Vista,S0009,750,531
+P0102,Earbuds 102,Mobiles,Earbuds,Urban Nest,S0104,10340,6188
+P0103,Smartphone 103,Mobiles,Smartphone,Nova,S0096,1185,657
+P0104,Earbuds 104,Mobiles,Earbuds,Vista,S0057,5709,4269
+P0105,Charger 105,Mobiles,Charger,Lotus,S0010,1349,1117
+P0106,Phone Case 106,Mobiles,Phone Case,Pearl,S0063,7086,5457
+P0107,Earbuds 107,Mobiles,Earbuds,Zenith,S0144,6023,4360
+P0108,Charger 108,Mobiles,Charger,Kaveri,S0111,6373,4755
+P0109,Earbuds 109,Mobiles,Earbuds,Kaveri,S0099,2598,1877
+P0110,Phone Case 110,Mobiles,Phone Case,Zenith,S0019,1928,1513
+P0111,Earbuds 111,Mobiles,Earbuds,Zenith,S0084,1281,974
+P0112,Earbuds 112,Mobiles,Earbuds,Kaveri,S0053,15712,11552
+P0113,Earbuds 113,Mobiles,Earbuds,Nova,S0037,33167,19942
+P0114,Smartphone 114,Mobiles,Smartphone,Metro,S0043,28369,19784
+P0115,Smartphone 115,Mobiles,Smartphone,Lotus,S0025,5542,3915
+P0116,Phone Case 116,Mobiles,Phone Case,Kaveri,S0031,37272,27185
+P0117,Earbuds 117,Mobiles,Earbuds,Nova,S0137,666,432
+P0118,Smartphone 118,Mobiles,Smartphone,Zenith,S0120,1266,872
+P0119,Earbuds 119,Mobiles,Earbuds,Urban Nest,S0120,3093,1981
+P0120,Earbuds 120,Mobiles,Earbuds,Zenith,S0017,675,545
+P0121,Phone Case 121,Mobiles,Phone Case,Orbit,S0133,22489,15921
+P0122,Smartphone 122,Mobiles,Smartphone,Urban Nest,S0050,10121,5817
+P0123,Smartphone 123,Mobiles,Smartphone,Urban Nest,S0144,2129,1292
+P0124,Earbuds 124,Mobiles,Earbuds,Pearl,S0069,30636,22945
+P0125,Earbuds 125,Mobiles,Earbuds,Pearl,S0057,24370,15347
+P0126,Smartphone 126,Mobiles,Smartphone,Orbit,S0083,18537,12025
+P0127,Charger 127,Mobiles,Charger,Nova,S0119,6901,5511
+P0128,Smartphone 128,Mobiles,Smartphone,Urban Nest,S0042,3026,2036
+P0129,Earbuds 129,Mobiles,Earbuds,Zenith,S0042,31486,20659
+P0130,Smartphone 130,Mobiles,Smartphone,Pearl,S0012,656,363
+P0131,Charger 131,Mobiles,Charger,Urban Nest,S0084,965,640
+P0132,Smartphone 132,Mobiles,Smartphone,Aarav,S0005,11963,7330
+P0133,Smartphone 133,Mobiles,Smartphone,Pearl,S0073,44175,31135
+P0134,Charger 134,Mobiles,Charger,Nova,S0022,38597,22008
+P0135,Smartphone 135,Mobiles,Smartphone,Aarav,S0080,19677,10831
+P0136,Charger 136,Mobiles,Charger,Vista,S0098,2396,1711
+P0137,Phone Case 137,Mobiles,Phone Case,Zenith,S0087,6210,4738
+P0138,Phone Case 138,Mobiles,Phone Case,Unknown,S0090,555,391
+P0139,Phone Case 139,Mobiles,Phone Case,Kaveri,S0101,2350,1562
+P0140,Earbuds 140,Mobiles,Earbuds,Vista,S0145,716,422
+P0141,Smartphone 141,Mobiles,Smartphone,Aarav,S0051,18088,12744
+P0142,Phone Case 142,Mobiles,Phone Case,Zenith,S0111,572,359
+P0143,Earbuds 143,Mobiles,Earbuds,Vista,S0046,5709,3920
+P0144,Charger 144,Mobiles,Charger,Aarav,S0007,2269,1869
+P0145,Smartphone 145,Mobiles,Smartphone,Urban Nest,S0028,7174,4748
+P0146,Phone Case 146,Mobiles,Phone Case,Aarav,S0026,617,418
+P0147,Phone Case 147,Mobiles,Phone Case,Aarav,S0108,1484,1023
+P0148,Charger 148,Mobiles,Charger,Nova,S0118,3330,2430
+P0149,Earbuds 149,Mobiles,Earbuds,Vista,S0042,503,355
+P0150,Phone Case 150,Mobiles,Phone Case,Kaveri,S0017,27379,19982
+P0151,Earbuds 151,Mobiles,Earbuds,Aarav,S0088,1780,1130
+P0152,Phone Case 152,Mobiles,Phone Case,Metro,S0074,503,324
+P0153,Phone Case 153,Mobiles,Phone Case,Aarav,S0061,3527,2438
+P0154,Phone Case 154,Mobiles,Phone Case,Orbit,S0108,4071,3450
+P0155,Charger 155,Mobiles,Charger,Kaveri,S0015,567,418
+P0156,Earbuds 156,Mobiles,Earbuds,Urban Nest,S0108,41799,32071
+P0157,Phone Case 157,Mobiles,Phone Case,Nova,S0134,704,498
+P0158,Charger 158,Mobiles,Charger,Nova,S0150,15462,9463
+P0159,Phone Case 159,Mobiles,Phone Case,Metro,S0043,3437,2733
+P0160,Earbuds 160,Mobiles,Earbuds,Zenith,S0149,8154,5360
+P0161,Phone Case 161,Mobiles,Phone Case,Zenith,S0134,844,581
+P0162,Phone Case 162,Mobiles,Phone Case,Aarav,S0092,3837,2522
+P0163,Charger 163,Mobiles,Charger,Zenith,S0001,12472,7552
+P0164,Charger 164,Mobiles,Charger,Metro,S0065,4118,3012
+P0165,Smartphone 165,Mobiles,Smartphone,Lotus,S0046,4952,3160
+P0166,Earbuds 166,Mobiles,Earbuds,Urban Nest,S0010,863,526
+P0167,Smartphone 167,Mobiles,Smartphone,Metro,S0141,1358,841
+P0168,Earbuds 168,Mobiles,Earbuds,Nova,S0126,15195,10078
+P0169,Women Clothing 169,Fashion,Women Clothing,Lotus,S0046,2868,2216
+P0170,Accessories 170,Fashion,Accessories,Orbit,S0035,786,666
+P0171,Footwear 171,Fashion,Footwear,Orbit,S0139,613,428
+P0172,Women Clothing 172,Fashion,Women Clothing,Urban Nest,S0122,399,280
+P0173,Accessories 173,Fashion,Accessories,Kaveri,S0031,889,697
+P0174,Footwear 174,Fashion,Footwear,Vista,S0127,3108,2125
+P0175,Men Clothing 175,Fashion,Men Clothing,Pearl,S0039,2602,1958
+P0176,Footwear 176,Fashion,Footwear,Aarav,S0073,845,640
+P0177,Accessories 177,Fashion,Accessories,Vista,S0095,666,483
+P0178,Women Clothing 178,Fashion,Women Clothing,Vista,S0004,2627,1634
+P0179,Women Clothing 179,Fashion,Women Clothing,Zenith,S0033,1284,995
+P0180,Men Clothing 180,Fashion,Men Clothing,Zenith,S0092,321,180
+P0181,Women Clothing 181,Fashion,Women Clothing,Kaveri,S0027,405,289
+P0182,Accessories 182,Fashion,Accessories,Lotus,S0062,674,486
+P0183,Accessories 183,Fashion,Accessories,Nova,S0107,1493,1043
+P0184,Men Clothing 184,Fashion,Men Clothing,Zenith,S0123,1594,1160
+P0185,Women Clothing 185,Fashion,Women Clothing,Unknown,S0035,1803,1335
+P0186,Footwear 186,Fashion,Footwear,Orbit,S0141,553,361
+P0187,Men Clothing 187,Fashion,Men Clothing,Pearl,S0006,1437,839
+P0188,Accessories 188,Fashion,Accessories,Lotus,S0021,2964,1759
+P0189,Footwear 189,Fashion,Footwear,Nova,S0049,2800,1929
+P0190,Footwear 190,Fashion,Footwear,Pearl,S0118,3374,2195
+P0191,Men Clothing 191,Fashion,Men Clothing,Nova,S0025,2467,1913
+P0192,Footwear 192,Fashion,Footwear,Aarav,S0099,1854,1481
+P0193,Footwear 193,Fashion,Footwear,Lotus,S0052,1267,832
+P0194,Men Clothing 194,Fashion,Men Clothing,Pearl,S0047,2280,1557
+P0195,Women Clothing 195,Fashion,Women Clothing,Pearl,S0137,2221,1338
+P0196,Men Clothing 196,Fashion,Men Clothing,Lotus,S0046,655,387
+P0197,Footwear 197,Fashion,Footwear,Nova,S0146,2607,2195
+P0198,Accessories 198,Fashion,Accessories,Lotus,S0146,709,431
+P0199,Men Clothing 199,Fashion,Men Clothing,Lotus,S0142,1605,993
+P0200,Accessories 200,Fashion,Accessories,Zenith,S0040,584,486
+P0201,Footwear 201,Fashion,Footwear,Pearl,S0078,566,373
+P0202,Women Clothing 202,Fashion,Women Clothing,Aarav,S0052,864,631
+P0203,Men Clothing 203,Fashion,Men Clothing,Orbit,S0001,903,593
+P0204,Footwear 204,Fashion,Footwear,Nova,S0076,2118,1488
+P0205,Men Clothing 205,Fashion,Men Clothing,Aarav,S0008,517,417
+P0206,Accessories 206,Fashion,Accessories,Orbit,S0055,560,368
+P0207,Women Clothing 207,Fashion,Women Clothing,Zenith,S0057,1765,1004
+P0208,Accessories 208,Fashion,Accessories,Zenith,S0011,3737,2574
+P0209,Women Clothing 209,Fashion,Women Clothing,Nova,S0059,574,395
+P0210,Accessories 210,Fashion,Accessories,Aarav,S0148,409,255
+P0211,Men Clothing 211,Fashion,Men Clothing,Aarav,S0081,362,299
+P0212,Women Clothing 212,Fashion,Women Clothing,Aarav,S0109,313,197
+P0213,Women Clothing 213,Fashion,Women Clothing,Vista,S0096,529,380
+P0214,Footwear 214,Fashion,Footwear,Pearl,S0001,507,391
+P0215,Footwear 215,Fashion,Footwear,Orbit,S0146,1418,1104
+P0216,Men Clothing 216,Fashion,Men Clothing,Orbit,S0097,360,272
+P0217,Accessories 217,Fashion,Accessories,Orbit,S0146,535,389
+P0218,Footwear 218,Fashion,Footwear,Pearl,S0082,3097,1766
+P0219,Women Clothing 219,Fashion,Women Clothing,Urban Nest,S0034,733,572
+P0220,Women Clothing 220,Fashion,Women Clothing,Pearl,S0022,491,304
+P0221,Footwear 221,Fashion,Footwear,Urban Nest,S0091,2902,1858
+P0222,Footwear 222,Fashion,Footwear,Vista,S0134,3240,2170
+P0223,Men Clothing 223,Fashion,Men Clothing,Lotus,S0074,2108,1367
+P0224,Women Clothing 224,Fashion,Women Clothing,Lotus,S0062,1233,960
+P0225,Women Clothing 225,Fashion,Women Clothing,Unknown,S0038,1205,905
+P0226,Women Clothing 226,Fashion,Women Clothing,Aarav,S0052,345,191
+P0227,Women Clothing 227,Fashion,Women Clothing,Zenith,S0024,2515,1977
+P0228,Men Clothing 228,Fashion,Men Clothing,Lotus,S0103,378,251
+P0229,Men Clothing 229,Fashion,Men Clothing,Zenith,S0024,2520,1559
+P0230,Men Clothing 230,Fashion,Men Clothing,Zenith,S0125,3355,2133
+P0231,Men Clothing 231,Fashion,Men Clothing,Zenith,S0099,512,313
+P0232,Men Clothing 232,Fashion,Men Clothing,Metro,S0003,2994,2437
+P0233,Men Clothing 233,Fashion,Men Clothing,Metro,S0132,334,191
+P0234,Women Clothing 234,Fashion,Women Clothing,Metro,S0039,2377,1933
+P0235,Footwear 235,Fashion,Footwear,Lotus,S0104,2106,1311
+P0236,Accessories 236,Fashion,Accessories,Kaveri,S0105,866,558
+P0237,Women Clothing 237,Fashion,Women Clothing,Nova,S0034,1236,807
+P0238,Footwear 238,Fashion,Footwear,Urban Nest,S0146,346,278
+P0239,Footwear 239,Fashion,Footwear,Zenith,S0051,659,406
+P0240,Footwear 240,Fashion,Footwear,Nova,S0117,1440,910
+P0241,Accessories 241,Fashion,Accessories,Aarav,S0044,627,457
+P0242,Women Clothing 242,Fashion,Women Clothing,Metro,S0143,449,344
+P0243,Accessories 243,Fashion,Accessories,Pearl,S0068,509,338
+P0244,Women Clothing 244,Fashion,Women Clothing,Kaveri,S0017,1280,787
+P0245,Accessories 245,Fashion,Accessories,Zenith,S0019,442,375
+P0246,Footwear 246,Fashion,Footwear,Metro,S0148,1620,1171
+P0247,Accessories 247,Fashion,Accessories,Metro,S0058,625,363
+P0248,Men Clothing 248,Fashion,Men Clothing,Pearl,S0098,3493,2895
+P0249,Women Clothing 249,Fashion,Women Clothing,Vista,S0005,423,276
+P0250,Men Clothing 250,Fashion,Men Clothing,Orbit,S0062,3079,2313
+P0251,Women Clothing 251,Fashion,Women Clothing,Metro,S0131,2987,1785
+P0252,Men Clothing 252,Fashion,Men Clothing,Zenith,S0085,3240,2249
+P0253,Footwear 253,Fashion,Footwear,Aarav,S0003,355,246
+P0254,Accessories 254,Fashion,Accessories,Pearl,S0034,2300,1429
+P0255,Women Clothing 255,Fashion,Women Clothing,Metro,S0106,1280,830
+P0256,Women Clothing 256,Fashion,Women Clothing,Orbit,S0007,1249,829
+P0257,Accessories 257,Fashion,Accessories,Aarav,S0145,1267,716
+P0258,Footwear 258,Fashion,Footwear,Pearl,S0121,1937,1553
+P0259,Men Clothing 259,Fashion,Men Clothing,Pearl,S0022,1716,1162
+P0260,Women Clothing 260,Fashion,Women Clothing,Lotus,S0107,376,210
+P0261,Footwear 261,Fashion,Footwear,Pearl,S0045,875,571
+P0262,Footwear 262,Fashion,Footwear,Vista,S0089,945,781
+P0263,Men Clothing 263,Fashion,Men Clothing,Nova,S0085,1710,969
+P0264,Accessories 264,Fashion,Accessories,Kaveri,S0017,607,415
+P0265,Men Clothing 265,Fashion,Men Clothing,Pearl,S0100,1562,1125
+P0266,Accessories 266,Fashion,Accessories,Pearl,S0081,548,422
+P0267,Men Clothing 267,Fashion,Men Clothing,Orbit,S0038,1104,789
+P0268,Footwear 268,Fashion,Footwear,Unknown,S0129,671,411
+P0269,Women Clothing 269,Fashion,Women Clothing,Vista,S0062,327,243
+P0270,Accessories 270,Fashion,Accessories,Orbit,S0147,1011,669
+P0271,Footwear 271,Fashion,Footwear,Pearl,S0081,858,615
+P0272,Women Clothing 272,Fashion,Women Clothing,Aarav,S0036,3668,2181
+P0273,Men Clothing 273,Fashion,Men Clothing,Pearl,S0077,899,752
+P0274,Footwear 274,Fashion,Footwear,Vista,S0149,1786,1114
+P0275,Men Clothing 275,Fashion,Men Clothing,Kaveri,S0075,515,312
+P0276,Accessories 276,Fashion,Accessories,Orbit,S0062,499,322
+P0277,Men Clothing 277,Fashion,Men Clothing,Metro,S0046,1601,1143
+P0278,Men Clothing 278,Fashion,Men Clothing,Orbit,S0034,377,242
+P0279,Accessories 279,Fashion,Accessories,Pearl,S0019,1345,1070
+P0280,Footwear 280,Fashion,Footwear,Zenith,S0112,487,365
+P0281,Footwear 281,Fashion,Footwear,Kaveri,S0086,369,213
+P0282,Men Clothing 282,Fashion,Men Clothing,Kaveri,S0037,626,513
+P0283,Women Clothing 283,Fashion,Women Clothing,Pearl,S0101,3038,2582
+P0284,Footwear 284,Fashion,Footwear,Pearl,S0079,868,647
+P0285,Footwear 285,Fashion,Footwear,Vista,S0095,3256,2487
+P0286,Men Clothing 286,Fashion,Men Clothing,Kaveri,S0039,576,411
+P0287,Women Clothing 287,Fashion,Women Clothing,Zenith,S0144,1821,1393
+P0288,Women Clothing 288,Fashion,Women Clothing,Aarav,S0128,445,306
+P0289,Decor 289,Home & Kitchen,Decor,Aarav,S0040,2041,1678
+P0290,Storage 290,Home & Kitchen,Storage,Pearl,S0100,494,340
+P0291,Decor 291,Home & Kitchen,Decor,Pearl,S0105,387,272
+P0292,Storage 292,Home & Kitchen,Storage,Lotus,S0008,6849,5656
+P0293,Decor 293,Home & Kitchen,Decor,Zenith,S0097,8294,6106
+P0294,Appliances 294,Home & Kitchen,Appliances,Orbit,S0024,6139,3992
+P0295,Cookware 295,Home & Kitchen,Cookware,Orbit,S0013,4363,3133
+P0296,Decor 296,Home & Kitchen,Decor,Aarav,S0022,8175,6822
+P0297,Storage 297,Home & Kitchen,Storage,Lotus,S0089,1888,1402
+P0298,Cookware 298,Home & Kitchen,Cookware,Unknown,S0119,5075,2806
+P0299,Storage 299,Home & Kitchen,Storage,Zenith,S0137,1264,963
+P0300,Cookware 300,Home & Kitchen,Cookware,Kaveri,S0096,7703,4473
+P0301,Cookware 301,Home & Kitchen,Cookware,Kaveri,S0092,599,482
+P0302,Cookware 302,Home & Kitchen,Cookware,Metro,S0020,502,385
+P0303,Appliances 303,Home & Kitchen,Appliances,Orbit,S0109,394,226
+P0304,Decor 304,Home & Kitchen,Decor,Urban Nest,S0073,1832,1375
+P0305,Decor 305,Home & Kitchen,Decor,Kaveri,S0135,548,307
+P0306,Decor 306,Home & Kitchen,Decor,Nova,S0043,379,221
+P0307,Storage 307,Home & Kitchen,Storage,Lotus,S0045,288,205
+P0308,Appliances 308,Home & Kitchen,Appliances,Urban Nest,S0002,623,483
+P0309,Decor 309,Home & Kitchen,Decor,Lotus,S0121,3344,1977
+P0310,Cookware 310,Home & Kitchen,Cookware,Urban Nest,S0050,3208,1826
+P0311,Appliances 311,Home & Kitchen,Appliances,Aarav,S0044,735,598
+P0312,Storage 312,Home & Kitchen,Storage,Zenith,S0058,2450,1913
+P0313,Decor 313,Home & Kitchen,Decor,Vista,S0089,2404,1656
+P0314,Decor 314,Home & Kitchen,Decor,Zenith,S0091,707,560
+P0315,Decor 315,Home & Kitchen,Decor,Lotus,S0012,6153,4675
+P0316,Appliances 316,Home & Kitchen,Appliances,Lotus,S0098,707,428
+P0317,Decor 317,Home & Kitchen,Decor,Lotus,S0042,1132,791
+P0318,Storage 318,Home & Kitchen,Storage,Urban Nest,S0060,423,250
+P0319,Appliances 319,Home & Kitchen,Appliances,Lotus,S0095,320,185
+P0320,Appliances 320,Home & Kitchen,Appliances,Nova,S0012,3261,2181
+P0321,Appliances 321,Home & Kitchen,Appliances,Zenith,S0029,571,437
+P0322,Decor 322,Home & Kitchen,Decor,Nova,S0124,1433,1183
+P0323,Decor 323,Home & Kitchen,Decor,Lotus,S0051,4510,3607
+P0324,Storage 324,Home & Kitchen,Storage,Urban Nest,S0027,713,548
+P0325,Cookware 325,Home & Kitchen,Cookware,Unknown,S0122,5174,4134
+P0326,Decor 326,Home & Kitchen,Decor,Zenith,S0100,3151,1777
+P0327,Storage 327,Home & Kitchen,Storage,Aarav,S0012,1302,927
+P0328,Cookware 328,Home & Kitchen,Cookware,Metro,S0137,296,203
+P0329,Cookware 329,Home & Kitchen,Cookware,Zenith,S0067,3071,2129
+P0330,Storage 330,Home & Kitchen,Storage,Orbit,S0098,1852,1319
+P0331,Storage 331,Home & Kitchen,Storage,Vista,S0111,1881,1207
+P0332,Storage 332,Home & Kitchen,Storage,Metro,S0054,6807,4300
+P0333,Cookware 333,Home & Kitchen,Cookware,Kaveri,S0009,763,613
+P0334,Appliances 334,Home & Kitchen,Appliances,Pearl,S0146,1868,1074
+P0335,Decor 335,Home & Kitchen,Decor,Aarav,S0071,2257,1500
+P0336,Appliances 336,Home & Kitchen,Appliances,Aarav,S0112,2867,1782
+P0337,Cookware 337,Home & Kitchen,Cookware,Orbit,S0107,501,377
+P0338,Cookware 338,Home & Kitchen,Cookware,Pearl,S0125,1598,1349
+P0339,Decor 339,Home & Kitchen,Decor,Lotus,S0141,969,576
+P0340,Storage 340,Home & Kitchen,Storage,Zenith,S0073,4999,3813
+P0341,Decor 341,Home & Kitchen,Decor,Metro,S0029,3100,2472
+P0342,Storage 342,Home & Kitchen,Storage,Pearl,S0146,790,591
+P0343,Appliances 343,Home & Kitchen,Appliances,Metro,S0025,4000,2604
+P0344,Cookware 344,Home & Kitchen,Cookware,Orbit,S0139,4999,3883
+P0345,Appliances 345,Home & Kitchen,Appliances,Nova,S0111,1408,942
+P0346,Decor 346,Home & Kitchen,Decor,Orbit,S0086,5974,3988
+P0347,Storage 347,Home & Kitchen,Storage,Lotus,S0044,1492,923
+P0348,Decor 348,Home & Kitchen,Decor,Aarav,S0070,1500,965
+P0349,Storage 349,Home & Kitchen,Storage,Nova,S0007,3498,2387
+P0350,Appliances 350,Home & Kitchen,Appliances,Pearl,S0086,1332,1006
+P0351,Appliances 351,Home & Kitchen,Appliances,Nova,S0060,417,343
+P0352,Storage 352,Home & Kitchen,Storage,Vista,S0012,293,243
+P0353,Storage 353,Home & Kitchen,Storage,Lotus,S0132,425,249
+P0354,Storage 354,Home & Kitchen,Storage,Nova,S0147,361,226
+P0355,Appliances 355,Home & Kitchen,Appliances,Nova,S0066,1723,1382
+P0356,Decor 356,Home & Kitchen,Decor,Urban Nest,S0007,2632,1918
+P0357,Appliances 357,Home & Kitchen,Appliances,Nova,S0057,2671,1971
+P0358,Storage 358,Home & Kitchen,Storage,Urban Nest,S0143,259,177
+P0359,Decor 359,Home & Kitchen,Decor,Aarav,S0040,575,369
+P0360,Appliances 360,Home & Kitchen,Appliances,Zenith,S0119,727,541
+P0361,Decor 361,Home & Kitchen,Decor,Vista,S0075,403,284
+P0362,Decor 362,Home & Kitchen,Decor,Zenith,S0043,8865,5031
+P0363,Decor 363,Home & Kitchen,Decor,Kaveri,S0029,277,159
+P0364,Appliances 364,Home & Kitchen,Appliances,Urban Nest,S0136,1899,1498
+P0365,Storage 365,Home & Kitchen,Storage,Urban Nest,S0076,2783,1943
+P0366,Decor 366,Home & Kitchen,Decor,Aarav,S0046,1055,612
+P0367,Appliances 367,Home & Kitchen,Appliances,Unknown,S0132,1874,1182
+P0368,Cookware 368,Home & Kitchen,Cookware,Lotus,S0039,4198,2845
+P0369,Storage 369,Home & Kitchen,Storage,Zenith,S0006,446,254
+P0370,Storage 370,Home & Kitchen,Storage,Lotus,S0148,694,481
+P0371,Storage 371,Home & Kitchen,Storage,Urban Nest,S0015,2195,1450
+P0372,Cookware 372,Home & Kitchen,Cookware,Pearl,S0035,1051,652
+P0373,Storage 373,Home & Kitchen,Storage,Zenith,S0022,2208,1594
+P0374,Cookware 374,Home & Kitchen,Cookware,Aarav,S0092,1251,698
+P0375,Storage 375,Home & Kitchen,Storage,Metro,S0086,3126,2508
+P0376,Decor 376,Home & Kitchen,Decor,Orbit,S0012,1047,694
+P0377,Decor 377,Home & Kitchen,Decor,Metro,S0072,1238,798
+P0378,Appliances 378,Home & Kitchen,Appliances,Orbit,S0038,6025,4475
+P0379,Storage 379,Home & Kitchen,Storage,Lotus,S0025,806,618
+P0380,Cookware 380,Home & Kitchen,Cookware,Zenith,S0147,1795,1523
+P0381,Appliances 381,Home & Kitchen,Appliances,Zenith,S0073,4297,3465
+P0382,Appliances 382,Home & Kitchen,Appliances,Zenith,S0132,2464,1946
+P0383,Storage 383,Home & Kitchen,Storage,Zenith,S0085,767,582
+P0384,Appliances 384,Home & Kitchen,Appliances,Urban Nest,S0007,1402,1083
+P0385,Storage 385,Home & Kitchen,Storage,Orbit,S0046,293,205
+P0386,Appliances 386,Home & Kitchen,Appliances,Lotus,S0113,412,332
+P0387,Decor 387,Home & Kitchen,Decor,Lotus,S0126,3048,1823
+P0388,Appliances 388,Home & Kitchen,Appliances,Zenith,S0109,318,190
+P0389,Cookware 389,Home & Kitchen,Cookware,Pearl,S0045,7212,4907
+P0390,Storage 390,Home & Kitchen,Storage,Zenith,S0067,3480,2476
+P0391,Appliances 391,Home & Kitchen,Appliances,Nova,S0123,3998,3058
+P0392,Storage 392,Home & Kitchen,Storage,Lotus,S0036,3629,2094
+P0393,Appliances 393,Home & Kitchen,Appliances,Urban Nest,S0131,325,276
+P0394,Cookware 394,Home & Kitchen,Cookware,Lotus,S0005,7827,6007
+P0395,Appliances 395,Home & Kitchen,Appliances,Kaveri,S0147,636,508
+P0396,Cookware 396,Home & Kitchen,Cookware,Lotus,S0007,6150,3881
+P0397,Storage 397,Home & Kitchen,Storage,Pearl,S0034,1248,997
+P0398,Cookware 398,Home & Kitchen,Cookware,Aarav,S0061,7104,5734
+P0399,Cookware 399,Home & Kitchen,Cookware,Pearl,S0117,2822,1953
+P0400,Storage 400,Home & Kitchen,Storage,Kaveri,S0042,1780,1359
+P0401,Cookware 401,Home & Kitchen,Cookware,Nova,S0002,442,294
+P0402,Appliances 402,Home & Kitchen,Appliances,Metro,S0029,590,477
+P0403,Cookware 403,Home & Kitchen,Cookware,Kaveri,S0064,2077,1657
+P0404,Storage 404,Home & Kitchen,Storage,Lotus,S0086,372,239
+P0405,Cookware 405,Home & Kitchen,Cookware,Vista,S0101,1736,1222
+P0406,Cookware 406,Home & Kitchen,Cookware,Metro,S0081,711,414
+P0407,Cookware 407,Home & Kitchen,Cookware,Pearl,S0001,4681,3655
+P0408,Cookware 408,Home & Kitchen,Cookware,Vista,S0089,286,200
+P0409,Skincare 409,Beauty,Skincare,Nova,S0118,168,129
+P0410,Skincare 410,Beauty,Skincare,Kaveri,S0014,1093,637
+P0411,Skincare 411,Beauty,Skincare,Nova,S0143,1785,1348
+P0412,Makeup 412,Beauty,Makeup,Metro,S0143,178,99
+P0413,Fragrance 413,Beauty,Fragrance,Kaveri,S0074,1635,1084
+P0414,Skincare 414,Beauty,Skincare,Aarav,S0080,2316,1315
+P0415,Skincare 415,Beauty,Skincare,Zenith,S0025,2121,1195
+P0416,Skincare 416,Beauty,Skincare,Lotus,S0023,1534,926
+P0417,Makeup 417,Beauty,Makeup,Urban Nest,S0024,2136,1551
+P0418,Makeup 418,Beauty,Makeup,Urban Nest,S0075,297,193
+P0419,Makeup 419,Beauty,Makeup,Vista,S0003,865,513
+P0420,Makeup 420,Beauty,Makeup,Nova,S0114,408,321
+P0421,Makeup 421,Beauty,Makeup,Lotus,S0058,1367,1149
+P0422,Fragrance 422,Beauty,Fragrance,Kaveri,S0035,875,641
+P0423,Fragrance 423,Beauty,Fragrance,Aarav,S0109,262,173
+P0424,Makeup 424,Beauty,Makeup,Metro,S0055,1102,607
+P0425,Skincare 425,Beauty,Skincare,Pearl,S0033,1979,1238
+P0426,Skincare 426,Beauty,Skincare,Lotus,S0136,213,132
+P0427,Haircare 427,Beauty,Haircare,Nova,S0008,2116,1170
+P0428,Fragrance 428,Beauty,Fragrance,Orbit,S0056,584,380
+P0429,Skincare 429,Beauty,Skincare,Vista,S0087,2445,1897
+P0430,Makeup 430,Beauty,Makeup,Lotus,S0139,216,146
+P0431,Skincare 431,Beauty,Skincare,Nova,S0059,256,212
+P0432,Skincare 432,Beauty,Skincare,Urban Nest,S0022,355,282
+P0433,Makeup 433,Beauty,Makeup,Aarav,S0053,273,151
+P0434,Haircare 434,Beauty,Haircare,Metro,S0085,1560,974
+P0435,Haircare 435,Beauty,Haircare,Unknown,S0026,569,411
+P0436,Haircare 436,Beauty,Haircare,Kaveri,S0070,1315,1034
+P0437,Haircare 437,Beauty,Haircare,Lotus,S0057,182,146
+P0438,Skincare 438,Beauty,Skincare,Lotus,S0016,603,397
+P0439,Fragrance 439,Beauty,Fragrance,Metro,S0023,1987,1319
+P0440,Haircare 440,Beauty,Haircare,Metro,S0035,786,585
+P0441,Skincare 441,Beauty,Skincare,Metro,S0090,313,208
+P0442,Haircare 442,Beauty,Haircare,Metro,S0049,959,572
+P0443,Fragrance 443,Beauty,Fragrance,Nova,S0075,291,219
+P0444,Skincare 444,Beauty,Skincare,Pearl,S0069,1202,1017
+P0445,Haircare 445,Beauty,Haircare,Aarav,S0040,1840,1513
+P0446,Makeup 446,Beauty,Makeup,Pearl,S0057,279,233
+P0447,Makeup 447,Beauty,Makeup,Metro,S0044,1331,800
+P0448,Fragrance 448,Beauty,Fragrance,Nova,S0121,1073,663
+P0449,Makeup 449,Beauty,Makeup,Zenith,S0001,169,128
+P0450,Haircare 450,Beauty,Haircare,Lotus,S0048,1844,1358
+P0451,Fragrance 451,Beauty,Fragrance,Lotus,S0074,162,125
+P0452,Haircare 452,Beauty,Haircare,Kaveri,S0013,333,189
+P0453,Skincare 453,Beauty,Skincare,Zenith,S0115,1484,934
+P0454,Fragrance 454,Beauty,Fragrance,Pearl,S0040,688,389
+P0455,Makeup 455,Beauty,Makeup,Kaveri,S0056,690,504
+P0456,Makeup 456,Beauty,Makeup,Metro,S0085,363,271
+P0457,Haircare 457,Beauty,Haircare,Kaveri,S0003,193,107
+P0458,Skincare 458,Beauty,Skincare,Metro,S0089,173,100
+P0459,Makeup 459,Beauty,Makeup,Vista,S0029,1727,1247
+P0460,Skincare 460,Beauty,Skincare,Nova,S0017,154,130
+P0461,Makeup 461,Beauty,Makeup,Unknown,S0100,543,448
+P0462,Fragrance 462,Beauty,Fragrance,Lotus,S0106,702,550
+P0463,Haircare 463,Beauty,Haircare,Orbit,S0085,1185,839
+P0464,Fragrance 464,Beauty,Fragrance,Nova,S0001,311,205
+P0465,Haircare 465,Beauty,Haircare,Aarav,S0120,189,157
+P0466,Makeup 466,Beauty,Makeup,Nova,S0042,202,161
+P0467,Haircare 467,Beauty,Haircare,Vista,S0013,465,340
+P0468,Haircare 468,Beauty,Haircare,Nova,S0053,236,174
+P0469,Fragrance 469,Beauty,Fragrance,Zenith,S0085,162,122
+P0470,Makeup 470,Beauty,Makeup,Vista,S0108,629,483
+P0471,Makeup 471,Beauty,Makeup,Lotus,S0049,164,104
+P0472,Fragrance 472,Beauty,Fragrance,Zenith,S0047,586,482
+P0473,Fragrance 473,Beauty,Fragrance,Kaveri,S0122,440,321
+P0474,Fragrance 474,Beauty,Fragrance,Nova,S0094,221,174
+P0475,Fragrance 475,Beauty,Fragrance,Pearl,S0119,388,273
+P0476,Haircare 476,Beauty,Haircare,Aarav,S0077,2494,1853
+P0477,Makeup 477,Beauty,Makeup,Zenith,S0041,1399,1178
+P0478,Skincare 478,Beauty,Skincare,Lotus,S0059,1177,654
+P0479,Fragrance 479,Beauty,Fragrance,Aarav,S0125,240,172
+P0480,Makeup 480,Beauty,Makeup,Kaveri,S0096,236,197
+P0481,Makeup 481,Beauty,Makeup,Metro,S0050,2434,1738
+P0482,Makeup 482,Beauty,Makeup,Metro,S0024,618,498
+P0483,Makeup 483,Beauty,Makeup,Urban Nest,S0045,1004,598
+P0484,Skincare 484,Beauty,Skincare,Vista,S0027,1749,1001
+P0485,Makeup 485,Beauty,Makeup,Vista,S0024,872,534
+P0486,Skincare 486,Beauty,Skincare,Vista,S0140,1380,956
+P0487,Haircare 487,Beauty,Haircare,Kaveri,S0134,1393,999
+P0488,Haircare 488,Beauty,Haircare,Urban Nest,S0117,1608,1021
+P0489,Haircare 489,Beauty,Haircare,Metro,S0147,228,172
+P0490,Skincare 490,Beauty,Skincare,Unknown,S0012,572,433
+P0491,Haircare 491,Beauty,Haircare,Metro,S0065,584,322
+P0492,Skincare 492,Beauty,Skincare,Urban Nest,S0041,217,162
+P0493,Makeup 493,Beauty,Makeup,Zenith,S0141,416,242
+P0494,Fragrance 494,Beauty,Fragrance,Zenith,S0132,407,304
+P0495,Makeup 495,Beauty,Makeup,Lotus,S0124,369,204
+P0496,Haircare 496,Beauty,Haircare,Metro,S0142,153,97
+P0497,Makeup 497,Beauty,Makeup,Aarav,S0088,1473,1189
+P0498,Skincare 498,Beauty,Skincare,Urban Nest,S0008,2459,1476
+P0499,Makeup 499,Beauty,Makeup,Pearl,S0053,1147,698
+P0500,Makeup 500,Beauty,Makeup,Lotus,S0026,2144,1350
+P0501,Makeup 501,Beauty,Makeup,Zenith,S0084,374,244
+P0502,Haircare 502,Beauty,Haircare,Zenith,S0056,829,485
+P0503,Makeup 503,Beauty,Makeup,Pearl,S0103,1747,969
+P0504,Makeup 504,Beauty,Makeup,Nova,S0118,806,600
+P0505,Skincare 505,Beauty,Skincare,Zenith,S0088,1376,844
+P0506,Fragrance 506,Beauty,Fragrance,Vista,S0077,318,175
+P0507,Skincare 507,Beauty,Skincare,Zenith,S0109,521,405
+P0508,Haircare 508,Beauty,Haircare,Nova,S0064,848,545
+P0509,Haircare 509,Beauty,Haircare,Pearl,S0029,1539,899
+P0510,Makeup 510,Beauty,Makeup,Kaveri,S0055,277,210
+P0511,Makeup 511,Beauty,Makeup,Lotus,S0150,1618,1110
+P0512,Makeup 512,Beauty,Makeup,Kaveri,S0049,1294,922
+P0513,Skincare 513,Beauty,Skincare,Nova,S0136,1008,662
+P0514,Makeup 514,Beauty,Makeup,Aarav,S0041,762,467
+P0515,Haircare 515,Beauty,Haircare,Metro,S0141,228,187
+P0516,Fragrance 516,Beauty,Fragrance,Urban Nest,S0021,1514,877
+P0517,Haircare 517,Beauty,Haircare,Pearl,S0055,611,377
+P0518,Haircare 518,Beauty,Haircare,Lotus,S0047,2059,1489
+P0519,Skincare 519,Beauty,Skincare,Pearl,S0033,1706,1322
+P0520,Fragrance 520,Beauty,Fragrance,Metro,S0122,1385,925
+P0521,Haircare 521,Beauty,Haircare,Metro,S0056,417,305
+P0522,Haircare 522,Beauty,Haircare,Kaveri,S0031,478,328
+P0523,Fragrance 523,Beauty,Fragrance,Nova,S0142,2295,1352
+P0524,Makeup 524,Beauty,Makeup,Nova,S0044,581,439
+P0525,Skincare 525,Beauty,Skincare,Nova,S0111,219,123
+P0526,Skincare 526,Beauty,Skincare,Pearl,S0136,1482,1155
+P0527,Haircare 527,Beauty,Haircare,Aarav,S0013,1711,1180
+P0528,Fragrance 528,Beauty,Fragrance,Aarav,S0093,1304,854
+P0529,Haircare 529,Beauty,Haircare,Zenith,S0078,316,221
+P0530,Makeup 530,Beauty,Makeup,Nova,S0006,2384,1733
+P0531,Haircare 531,Beauty,Haircare,Aarav,S0115,657,445
+P0532,Makeup 532,Beauty,Makeup,Kaveri,S0036,603,338
+P0533,Fragrance 533,Beauty,Fragrance,Metro,S0069,343,207
+P0534,Fragrance 534,Beauty,Fragrance,Urban Nest,S0139,924,556
+P0535,Makeup 535,Beauty,Makeup,Unknown,S0049,215,171
+P0536,Skincare 536,Beauty,Skincare,Metro,S0082,1481,963
+P0537,Fragrance 537,Beauty,Fragrance,Zenith,S0103,1452,837
+P0538,Skincare 538,Beauty,Skincare,Metro,S0108,1645,1213
+P0539,Haircare 539,Beauty,Haircare,Zenith,S0095,1161,922
+P0540,Makeup 540,Beauty,Makeup,Unknown,S0077,1978,1160
+P0541,Makeup 541,Beauty,Makeup,Kaveri,S0129,2353,1379
+P0542,Makeup 542,Beauty,Makeup,Zenith,S0091,155,114
+P0543,Skincare 543,Beauty,Skincare,Zenith,S0022,290,197
+P0544,Haircare 544,Beauty,Haircare,Aarav,S0033,352,284
+P0545,Haircare 545,Beauty,Haircare,Kaveri,S0094,2389,1934
+P0546,Haircare 546,Beauty,Haircare,Kaveri,S0137,162,113
+P0547,Fragrance 547,Beauty,Fragrance,Pearl,S0001,718,563
+P0548,Skincare 548,Beauty,Skincare,Nova,S0015,1177,846
+P0549,Fiction 549,Books,Fiction,Metro,S0055,819,499
+P0550,Academic 550,Books,Academic,Aarav,S0023,214,170
+P0551,Academic 551,Books,Academic,Lotus,S0015,553,464
+P0552,Fiction 552,Books,Fiction,Orbit,S0102,836,681
+P0553,Fiction 553,Books,Fiction,Kaveri,S0012,262,147
+P0554,Fiction 554,Books,Fiction,Zenith,S0104,110,72
+P0555,Fiction 555,Books,Fiction,Zenith,S0013,113,94
+P0556,Academic 556,Books,Academic,Metro,S0117,245,206
+P0557,Kids 557,Books,Kids,Vista,S0089,474,400
+P0558,Academic 558,Books,Academic,Aarav,S0118,193,130
+P0559,Fiction 559,Books,Fiction,Vista,S0139,141,114
+P0560,Kids 560,Books,Kids,Kaveri,S0112,758,537
+P0561,Non-Fiction 561,Books,Non-Fiction,Nova,S0086,787,535
+P0562,Fiction 562,Books,Fiction,Aarav,S0102,359,285
+P0563,Academic 563,Books,Academic,Metro,S0115,106,89
+P0564,Academic 564,Books,Academic,Vista,S0093,215,168
+P0565,Kids 565,Books,Kids,Zenith,S0027,311,181
+P0566,Fiction 566,Books,Fiction,Orbit,S0096,297,214
+P0567,Kids 567,Books,Kids,Aarav,S0013,479,373
+P0568,Fiction 568,Books,Fiction,Pearl,S0106,556,430
+P0569,Fiction 569,Books,Fiction,Lotus,S0070,831,537
+P0570,Academic 570,Books,Academic,Unknown,S0095,103,70
+P0571,Kids 571,Books,Kids,Nova,S0087,138,79
+P0572,Kids 572,Books,Kids,Urban Nest,S0136,564,427
+P0573,Academic 573,Books,Academic,Metro,S0105,114,72
+P0574,Academic 574,Books,Academic,Lotus,S0021,399,304
+P0575,Non-Fiction 575,Books,Non-Fiction,Pearl,S0010,727,495
+P0576,Kids 576,Books,Kids,Unknown,S0117,658,379
+P0577,Academic 577,Books,Academic,Lotus,S0048,743,586
+P0578,Non-Fiction 578,Books,Non-Fiction,Lotus,S0005,164,100
+P0579,Fiction 579,Books,Fiction,Aarav,S0094,290,242
+P0580,Fiction 580,Books,Fiction,Vista,S0124,296,181
+P0581,Academic 581,Books,Academic,Vista,S0086,121,83
+P0582,Non-Fiction 582,Books,Non-Fiction,Vista,S0048,885,610
+P0583,Non-Fiction 583,Books,Non-Fiction,Aarav,S0038,403,276
+P0584,Academic 584,Books,Academic,Lotus,S0065,147,101
+P0585,Non-Fiction 585,Books,Non-Fiction,Lotus,S0069,409,272
+P0586,Kids 586,Books,Kids,Vista,S0119,842,470
+P0587,Fiction 587,Books,Fiction,Nova,S0017,129,90
+P0588,Fiction 588,Books,Fiction,Zenith,S0146,211,146
+P0589,Fiction 589,Books,Fiction,Lotus,S0027,159,91
+P0590,Academic 590,Books,Academic,Zenith,S0102,119,83
+P0591,Kids 591,Books,Kids,Metro,S0026,394,319
+P0592,Academic 592,Books,Academic,Pearl,S0102,511,302
+P0593,Fiction 593,Books,Fiction,Orbit,S0009,289,193
+P0594,Academic 594,Books,Academic,Metro,S0059,391,280
+P0595,Fiction 595,Books,Fiction,Lotus,S0063,238,183
+P0596,Non-Fiction 596,Books,Non-Fiction,Kaveri,S0058,385,305
+P0597,Kids 597,Books,Kids,Vista,S0068,768,523
+P0598,Kids 598,Books,Kids,Nova,S0132,745,580
+P0599,Kids 599,Books,Kids,Vista,S0149,627,449
+P0600,Academic 600,Books,Academic,Aarav,S0100,250,162
+P0601,Non-Fiction 601,Books,Non-Fiction,Pearl,S0088,508,302
+P0602,Non-Fiction 602,Books,Non-Fiction,Urban Nest,S0097,175,116
+P0603,Kids 603,Books,Kids,Kaveri,S0114,108,67
+P0604,Non-Fiction 604,Books,Non-Fiction,Nova,S0106,188,145
+P0605,Fiction 605,Books,Fiction,Zenith,S0017,822,471
+P0606,Non-Fiction 606,Books,Non-Fiction,Vista,S0003,385,235
+P0607,Fiction 607,Books,Fiction,Kaveri,S0078,363,269
+P0608,Academic 608,Books,Academic,Lotus,S0059,632,400
+P0609,Academic 609,Books,Academic,Aarav,S0150,327,224
+P0610,Fiction 610,Books,Fiction,Pearl,S0002,161,121
+P0611,Kids 611,Books,Kids,Zenith,S0126,601,508
+P0612,Academic 612,Books,Academic,Metro,S0110,180,108
+P0613,Fiction 613,Books,Fiction,Aarav,S0035,775,653
+P0614,Non-Fiction 614,Books,Non-Fiction,Nova,S0032,437,344
+P0615,Academic 615,Books,Academic,Orbit,S0140,719,451
+P0616,Fiction 616,Books,Fiction,Urban Nest,S0025,794,511
+P0617,Academic 617,Books,Academic,Zenith,S0051,138,92
+P0618,Academic 618,Books,Academic,Aarav,S0022,111,62
+P0619,Fiction 619,Books,Fiction,Zenith,S0051,106,59
+P0620,Academic 620,Books,Academic,Nova,S0085,195,151
+P0621,Fiction 621,Books,Fiction,Lotus,S0149,443,244
+P0622,Non-Fiction 622,Books,Non-Fiction,Aarav,S0015,109,92
+P0623,Academic 623,Books,Academic,Vista,S0105,350,281
+P0624,Kids 624,Books,Kids,Vista,S0132,245,167
+P0625,Non-Fiction 625,Books,Non-Fiction,Pearl,S0013,128,101
+P0626,Kids 626,Books,Kids,Lotus,S0129,242,167
+P0627,Kids 627,Books,Kids,Kaveri,S0017,450,290
+P0628,Fiction 628,Books,Fiction,Zenith,S0149,684,430
+P0629,Non-Fiction 629,Books,Non-Fiction,Aarav,S0020,144,102
+P0630,Kids 630,Books,Kids,Kaveri,S0007,339,195
+P0631,Academic 631,Books,Academic,Pearl,S0145,746,457
+P0632,Fiction 632,Books,Fiction,Pearl,S0010,170,96
+P0633,Fiction 633,Books,Fiction,Nova,S0021,486,346
+P0634,Non-Fiction 634,Books,Non-Fiction,Urban Nest,S0072,202,164
+P0635,Academic 635,Books,Academic,Vista,S0135,171,104
+P0636,Non-Fiction 636,Books,Non-Fiction,Urban Nest,S0103,117,79
+P0637,Kids 637,Books,Kids,Zenith,S0042,543,301
+P0638,Academic 638,Books,Academic,Lotus,S0092,167,95
+P0639,Non-Fiction 639,Books,Non-Fiction,Pearl,S0035,229,174
+P0640,Academic 640,Books,Academic,Urban Nest,S0012,138,91
+P0641,Non-Fiction 641,Books,Non-Fiction,Kaveri,S0038,170,114
+P0642,Non-Fiction 642,Books,Non-Fiction,Aarav,S0002,313,200
+P0643,Non-Fiction 643,Books,Non-Fiction,Nova,S0134,179,112
+P0644,Kids 644,Books,Kids,Nova,S0128,139,92
+P0645,Academic 645,Books,Academic,Vista,S0084,150,125
+P0646,Academic 646,Books,Academic,Urban Nest,S0105,688,412
+P0647,Academic 647,Books,Academic,Zenith,S0113,289,238
+P0648,Academic 648,Books,Academic,Vista,S0132,101,72
+P0649,Non-Fiction 649,Books,Non-Fiction,Metro,S0059,139,95
+P0650,Academic 650,Books,Academic,Lotus,S0023,300,175
+P0651,Academic 651,Books,Academic,Metro,S0097,428,343
+P0652,Academic 652,Books,Academic,Pearl,S0005,640,500
+P0653,Non-Fiction 653,Books,Non-Fiction,Kaveri,S0042,545,422
+P0654,Non-Fiction 654,Books,Non-Fiction,Pearl,S0149,874,605
+P0655,Kids 655,Books,Kids,Orbit,S0011,567,422
+P0656,Kids 656,Books,Kids,Nova,S0150,783,508
+P0657,Academic 657,Books,Academic,Urban Nest,S0092,860,474
+P0658,Fiction 658,Books,Fiction,Kaveri,S0034,449,278
+P0659,Non-Fiction 659,Books,Non-Fiction,Aarav,S0016,336,265
+P0660,Non-Fiction 660,Books,Non-Fiction,Urban Nest,S0094,106,63
+P0661,Academic 661,Books,Academic,Kaveri,S0073,666,511
+P0662,Kids 662,Books,Kids,Zenith,S0078,688,479
+P0663,Kids 663,Books,Kids,Pearl,S0091,109,80
+P0664,Academic 664,Books,Academic,Aarav,S0081,133,91
+P0665,Fiction 665,Books,Fiction,Urban Nest,S0142,370,259
+P0666,Non-Fiction 666,Books,Non-Fiction,Pearl,S0115,238,188
+P0667,Academic 667,Books,Academic,Nova,S0150,190,149
+P0668,Academic 668,Books,Academic,Pearl,S0065,102,66
+P0669,Kids 669,Books,Kids,Zenith,S0093,539,403
+P0670,Kids 670,Books,Kids,Zenith,S0149,637,441
+P0671,Fiction 671,Books,Fiction,Vista,S0009,465,328
+P0672,Kids 672,Books,Kids,Aarav,S0147,127,72
+P0673,Fiction 673,Books,Fiction,Nova,S0084,829,692
+P0674,Non-Fiction 674,Books,Non-Fiction,Orbit,S0088,442,286
+P0675,Non-Fiction 675,Books,Non-Fiction,Aarav,S0053,190,129
+P0676,Academic 676,Books,Academic,Lotus,S0058,164,136
+P0677,Non-Fiction 677,Books,Non-Fiction,Orbit,S0110,645,444
+P0678,Kids 678,Books,Kids,Orbit,S0059,215,175
+P0679,Non-Fiction 679,Books,Non-Fiction,Nova,S0075,180,139
+P0680,Kids 680,Books,Kids,Urban Nest,S0112,536,405
+P0681,Academic 681,Books,Academic,Vista,S0052,122,72
+P0682,Fiction 682,Books,Fiction,Orbit,S0005,867,485
+P0683,Kids 683,Books,Kids,Metro,S0066,198,116
+P0684,Kids 684,Books,Kids,Metro,S0111,238,177
+P0685,Non-Fiction 685,Books,Non-Fiction,Kaveri,S0047,167,94
+P0686,Academic 686,Books,Academic,Orbit,S0042,529,422
+P0687,Non-Fiction 687,Books,Non-Fiction,Urban Nest,S0102,449,257
+P0688,Kids 688,Books,Kids,Urban Nest,S0079,177,139
+P0689,Kids 689,Books,Kids,Kaveri,S0009,646,398
+P0690,Kids 690,Books,Kids,Kaveri,S0037,120,99
+P0691,Kids 691,Books,Kids,Orbit,S0044,330,182
+P0692,Academic 692,Books,Academic,Vista,S0015,130,76
+P0693,Academic 693,Books,Academic,Nova,S0018,271,217
+P0694,Kids 694,Books,Kids,Pearl,S0030,763,535
+P0695,Non-Fiction 695,Books,Non-Fiction,Nova,S0138,111,75
+P0696,Academic 696,Books,Academic,Kaveri,S0126,456,259
+P0697,Kids 697,Books,Kids,Aarav,S0133,786,583
+P0698,Kids 698,Books,Kids,Metro,S0060,110,69
+P0699,Kids 699,Books,Kids,Nova,S0125,578,372
+P0700,Kids 700,Books,Kids,Orbit,S0041,879,664
+P0701,Kids 701,Books,Kids,Nova,S0031,580,415
+P0702,Fiction 702,Books,Fiction,Vista,S0123,443,280
+P0703,Kids 703,Books,Kids,Lotus,S0082,680,376
+P0704,Kids 704,Books,Kids,Urban Nest,S0150,121,93
+P0705,Academic 705,Books,Academic,Lotus,S0117,396,308
+P0706,Fiction 706,Books,Fiction,Metro,S0128,421,330
+P0707,Fiction 707,Books,Fiction,Aarav,S0040,290,226
+P0708,Kids 708,Books,Kids,Orbit,S0148,219,141
+P0709,Organic 709,Grocery,Organic,Lotus,S0010,182,148
+P0710,Beverages 710,Grocery,Beverages,Vista,S0081,857,540
+P0711,Organic 711,Grocery,Organic,Pearl,S0035,760,541
+P0712,Beverages 712,Grocery,Beverages,Pearl,S0007,62,46
+P0713,Organic 713,Grocery,Organic,Orbit,S0066,648,435
+P0714,Snacks 714,Grocery,Snacks,Metro,S0017,599,430
+P0715,Staples 715,Grocery,Staples,Orbit,S0067,492,401
+P0716,Beverages 716,Grocery,Beverages,Urban Nest,S0021,114,65
+P0717,Staples 717,Grocery,Staples,Lotus,S0054,528,445
+P0718,Beverages 718,Grocery,Beverages,Kaveri,S0044,501,314
+P0719,Beverages 719,Grocery,Beverages,Urban Nest,S0084,442,313
+P0720,Beverages 720,Grocery,Beverages,Aarav,S0053,209,155
+P0721,Snacks 721,Grocery,Snacks,Metro,S0108,563,455
+P0722,Staples 722,Grocery,Staples,Zenith,S0046,149,118
+P0723,Staples 723,Grocery,Staples,Lotus,S0013,1095,697
+P0724,Snacks 724,Grocery,Snacks,Vista,S0121,585,410
+P0725,Organic 725,Grocery,Organic,Pearl,S0143,63,40
+P0726,Snacks 726,Grocery,Snacks,Orbit,S0021,429,328
+P0727,Snacks 727,Grocery,Snacks,Orbit,S0064,386,318
+P0728,Staples 728,Grocery,Staples,Lotus,S0134,315,212
+P0729,Organic 729,Grocery,Organic,Lotus,S0039,356,224
+P0730,Snacks 730,Grocery,Snacks,Nova,S0064,935,591
+P0731,Beverages 731,Grocery,Beverages,Zenith,S0099,1190,936
+P0732,Beverages 732,Grocery,Beverages,Urban Nest,S0067,633,356
+P0733,Snacks 733,Grocery,Snacks,Metro,S0008,745,513
+P0734,Snacks 734,Grocery,Snacks,Orbit,S0018,279,222
+P0735,Snacks 735,Grocery,Snacks,Kaveri,S0024,950,751
+P0736,Organic 736,Grocery,Organic,Orbit,S0146,531,344
+P0737,Beverages 737,Grocery,Beverages,Aarav,S0095,932,667
+P0738,Staples 738,Grocery,Staples,Urban Nest,S0111,87,60
+P0739,Staples 739,Grocery,Staples,Pearl,S0121,235,143
+P0740,Snacks 740,Grocery,Snacks,Aarav,S0143,103,81
+P0741,Staples 741,Grocery,Staples,Urban Nest,S0149,293,184
+P0742,Beverages 742,Grocery,Beverages,Kaveri,S0084,78,49
+P0743,Organic 743,Grocery,Organic,Nova,S0016,821,555
+P0744,Beverages 744,Grocery,Beverages,Metro,S0143,556,374
+P0745,Staples 745,Grocery,Staples,Urban Nest,S0133,69,40
+P0746,Snacks 746,Grocery,Snacks,Orbit,S0016,435,256
+P0747,Beverages 747,Grocery,Beverages,Orbit,S0131,224,142
+P0748,Organic 748,Grocery,Organic,Orbit,S0107,199,159
+P0749,Snacks 749,Grocery,Snacks,Urban Nest,S0105,171,110
+P0750,Beverages 750,Grocery,Beverages,Kaveri,S0103,86,54
+P0751,Organic 751,Grocery,Organic,Pearl,S0018,156,97
+P0752,Snacks 752,Grocery,Snacks,Vista,S0132,228,178
+P0753,Beverages 753,Grocery,Beverages,Kaveri,S0047,155,116
+P0754,Organic 754,Grocery,Organic,Vista,S0009,468,272
+P0755,Staples 755,Grocery,Staples,Metro,S0031,145,88
+P0756,Organic 756,Grocery,Organic,Lotus,S0132,510,415
+P0757,Snacks 757,Grocery,Snacks,Nova,S0048,237,150
+P0758,Organic 758,Grocery,Organic,Pearl,S0031,128,91
+P0759,Staples 759,Grocery,Staples,Pearl,S0138,83,58
+P0760,Organic 760,Grocery,Organic,Urban Nest,S0136,1082,852
+P0761,Beverages 761,Grocery,Beverages,Metro,S0034,371,227
+P0762,Beverages 762,Grocery,Beverages,Aarav,S0076,959,789
+P0763,Snacks 763,Grocery,Snacks,Kaveri,S0150,195,144
+P0764,Organic 764,Grocery,Organic,Nova,S0132,224,158
+P0765,Snacks 765,Grocery,Snacks,Urban Nest,S0027,62,43
+P0766,Snacks 766,Grocery,Snacks,Nova,S0037,107,90
+P0767,Beverages 767,Grocery,Beverages,Unknown,S0007,84,51
+P0768,Beverages 768,Grocery,Beverages,Pearl,S0031,989,697

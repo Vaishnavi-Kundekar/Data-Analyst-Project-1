@@ -1,0 +1,151 @@
+﻿seller_id,seller_city,seller_state,joining_date,seller_rating
+S0001,Hyderabad,Telangana,2021-03-13,4.2
+S0002,Jaipur,Rajasthan,2021-05-23,4.5
+S0003,Lucknow,Uttar Pradesh,2021-09-23,4.1
+S0004,Hubli,Karnataka,2022-06-14,4.3
+S0005,Noida,Uttar Pradesh,2022-10-14,4.8
+S0006,Nagpur,Maharashtra,2021-10-30,3.3
+S0007,Nashik,Maharashtra,2021-03-10,3.8
+S0008,Kochi,Kerala,2022-04-22,4.8
+S0009,Mysuru,Karnataka,2021-02-05,4.6
+S0010,Chennai,Tamil Nadu,2022-09-16,4.2
+S0011,Thiruvananthapuram,Kerala,2022-06-17,3.6
+S0012,Bengaluru,Karnataka,2021-10-04,3.8
+S0013,Dwarka,Delhi,2022-01-22,4.7
+S0014,Nagpur,Maharashtra,2021-07-18,4.4
+S0015,Madurai,Tamil Nadu,2022-05-05,3.7
+S0016,Dwarka,Delhi,2021-07-08,3.4
+S0017,Pune,Maharashtra,2022-06-05,4.5
+S0018,Lucknow,Uttar Pradesh,2022-09-19,4.2
+S0019,Bengaluru,Karnataka,2021-11-29,4.8
+S0020,Warangal,Telangana,2022-01-08,3.9
+S0021,Mumbai,Maharashtra,2021-12-01,3.8
+S0022,Madurai,Tamil Nadu,2022-12-16,3.7
+S0023,Vadodara,Gujarat,2022-03-20,4
+S0024,Chennai,Tamil Nadu,2022-10-30,3.7
+S0025,Hubli,Karnataka,2021-06-17,3.3
+S0026,Bengaluru,Karnataka,2022-11-06,3.7
+S0027,Mumbai,Maharashtra,2021-03-20,3.6
+S0028,Nagpur,Maharashtra,2022-11-22,4.6
+S0029,Chennai,Tamil Nadu,2021-10-31,3.6
+S0030,Mumbai,Maharashtra,2022-05-13,4
+S0031,Dwarka,Delhi,2022-10-16,4.3
+S0032,Nashik,Maharashtra,2022-04-26,3.5
+S0033,Lucknow,Uttar Pradesh,2022-12-05,4.1
+S0034,Coimbatore,Tamil Nadu,2021-08-31,4.6
+S0035,Warangal,Telangana,2021-05-02,4.2
+S0036,Hyderabad,Telangana,2022-05-16,4
+S0037,Bengaluru,Karnataka,2022-02-28,4.6
+S0038,New Delhi,Delhi,2022-09-25,4.8
+S0039,Hubli,Karnataka,2022-01-29,4.6
+S0040,Hyderabad,Telangana,2021-03-10,3.9
+S0041,Mysuru,Karnataka,2021-12-21,4.2
+S0042,Pune,Maharashtra,2021-04-29,4.1
+S0043,Jodhpur,Rajasthan,2021-07-04,3.7
+S0044,Kolkata,West Bengal,2022-10-07,3.9
+S0045,Nagpur,Maharashtra,2022-11-25,4.6
+S0046,Jodhpur,Rajasthan,2022-04-23,3.7
+S0047,Nagpur,Maharashtra,2021-03-14,4.7
+S0048,Nagpur,Maharashtra,2022-09-06,4.9
+S0049,Mumbai,Maharashtra,2022-12-01,3.7
+S0050,Thiruvananthapuram,Kerala,2021-03-01,3.4
+S0051,New Delhi,Delhi,2022-08-16,4.8
+S0052,Lucknow,Uttar Pradesh,2022-04-27,3.5
+S0053,Surat,Gujarat,2021-07-04,4.5
+S0054,Coimbatore,Tamil Nadu,2022-10-25,3.3
+S0055,Mysuru,Karnataka,2022-09-04,3.6
+S0056,Nashik,Maharashtra,2021-08-11,3.6
+S0057,Howrah,West Bengal,2022-12-28,3.7
+S0058,Mysuru,Karnataka,2021-08-21,4.8
+S0059,Warangal,Telangana,2021-12-18,3.5
+S0060,Pune,Maharashtra,2022-07-17,3.5
+S0061,Noida,Uttar Pradesh,2021-10-29,4.4
+S0062,Vadodara,Gujarat,2022-05-21,4.8
+S0063,Coimbatore,Tamil Nadu,2021-03-08,3.9
+S0064,Madurai,Tamil Nadu,2022-03-17,4.5
+S0065,Hubli,Karnataka,2021-07-27,3.3
+S0066,Hubli,Karnataka,2022-06-28,4.6
+S0067,Pune,Maharashtra,2021-05-28,4.4
+S0068,Surat,Gujarat,2022-06-13,4.7
+S0069,Pune,Maharashtra,2022-01-11,4.3
+S0070,Nagpur,Maharashtra,2021-06-19,4.8
+S0071,Nagpur,Maharashtra,2021-03-24,3.9
+S0072,New Delhi,Delhi,2021-07-24,4.4
+S0073,Hyderabad,Telangana,2021-09-21,4.4
+S0074,Surat,Gujarat,2021-09-04,3.7
+S0075,Mysuru,Karnataka,2022-03-23,4.8
+S0076,Bengaluru,Karnataka,2021-09-08,4.5
+S0077,Warangal,Telangana,2021-11-25,4.7
+S0078,Warangal,Telangana,2022-01-01,3.8
+S0079,Lucknow,Uttar Pradesh,2022-05-27,4.6
+S0080,Kanpur,Uttar Pradesh,2022-05-01,3.7
+S0081,Lucknow,Uttar Pradesh,2022-10-07,4.8
+S0082,Kanpur,Uttar Pradesh,2021-08-15,3.2
+S0083,Jaipur,Rajasthan,2022-12-17,4.3
+S0084,Warangal,Telangana,2022-10-12,3.4
+S0085,Warangal,Telangana,2022-06-10,4.4
+S0086,Howrah,West Bengal,2022-09-25,3.8
+S0087,New Delhi,Delhi,2021-07-26,4.7
+S0088,Bengaluru,Karnataka,2022-10-05,4.7
+S0089,Jaipur,Rajasthan,2022-02-16,3.8
+S0090,Coimbatore,Tamil Nadu,2021-08-07,4.6
+S0091,Mumbai,Maharashtra,2021-11-15,4.4
+S0092,Mysuru,Karnataka,2021-11-13,3.9
+S0093,Mumbai,Maharashtra,2022-05-06,3.8
+S0094,Bengaluru,Karnataka,2022-02-20,3.6
+S0095,Hyderabad,Telangana,2021-07-14,3.3
+S0096,Chennai,Tamil Nadu,2022-02-02,4.1
+S0097,Chennai,Tamil Nadu,2021-08-30,4.1
+S0098,Nagpur,Maharashtra,2021-06-01,4
+S0099,Madurai,Tamil Nadu,2022-07-14,4.8
+S0100,Nashik,Maharashtra,2022-10-08,3.2
+S0101,Bengaluru,Karnataka,2022-02-11,4.6
+S0102,Vadodara,Gujarat,2022-04-08,4.6
+S0103,Pune,Maharashtra,2022-09-19,4.5
+S0104,Jaipur,Rajasthan,2021-07-18,4.1
+S0105,Vadodara,Gujarat,2021-10-22,3.5
+S0106,New Delhi,Delhi,2021-09-28,4.7
+S0107,Hubli,Karnataka,2021-08-23,4.5
+S0108,Mumbai,Maharashtra,2022-03-03,4.6
+S0109,Pune,Maharashtra,2022-01-09,3.6
+S0110,Jodhpur,Rajasthan,2022-07-28,4.1
+S0111,Ahmedabad,Gujarat,2021-08-08,3.9
+S0112,Noida,Uttar Pradesh,2021-03-10,4.3
+S0113,Surat,Gujarat,2021-04-30,4.5
+S0114,Jodhpur,Rajasthan,2022-03-22,3.5
+S0115,Jaipur,Rajasthan,2022-11-28,3.5
+S0116,Pune,Maharashtra,2021-04-27,3.3
+S0117,New Delhi,Delhi,2021-11-25,3.5
+S0118,Bengaluru,Karnataka,2021-07-06,3.6
+S0119,Hubli,Karnataka,2022-06-05,3.3
+S0120,Coimbatore,Tamil Nadu,2021-05-08,3.8
+S0121,Dwarka,Delhi,2021-05-25,4.3
+S0122,Kanpur,Uttar Pradesh,2022-12-21,4.5
+S0123,Nashik,Maharashtra,2021-12-02,3.8
+S0124,Kanpur,Uttar Pradesh,2022-02-01,3.3
+S0125,Bengaluru,Karnataka,2021-09-28,4.5
+S0126,Mumbai,Maharashtra,2022-07-04,3.9
+S0127,Noida,Uttar Pradesh,2022-10-25,3.6
+S0128,Chennai,Tamil Nadu,2022-06-24,4
+S0129,Howrah,West Bengal,2021-12-30,4.8
+S0130,Jaipur,Rajasthan,2022-06-27,3.8
+S0131,Mumbai,Maharashtra,2022-02-11,4.8
+S0132,Dwarka,Delhi,2022-04-04,3.6
+S0133,Nagpur,Maharashtra,2021-09-03,3.4
+S0134,Nagpur,Maharashtra,2022-03-20,3.5
+S0135,Thiruvananthapuram,Kerala,2022-09-22,4.5
+S0136,Noida,Uttar Pradesh,2021-10-15,4.1
+S0137,Bengaluru,Karnataka,2022-08-06,4.2
+S0138,Ahmedabad,Gujarat,2022-06-05,4.8
+S0139,Jodhpur,Rajasthan,2021-08-25,4.1
+S0140,Dwarka,Delhi,2022-06-25,3.4
+S0141,Nagpur,Maharashtra,2022-11-19,4.4
+S0142,Kanpur,Uttar Pradesh,2022-04-24,3.6
+S0143,Howrah,West Bengal,2022-04-05,4.2
+S0144,Mumbai,Maharashtra,2021-09-08,4.7
+S0145,Coimbatore,Tamil Nadu,2021-08-23,4
+S0146,Pune,Maharashtra,2023-01-01,3.7
+S0147,Hyderabad,Telangana,2021-07-21,4.2
+S0148,Ahmedabad,Gujarat,2021-07-28,3.4
+S0149,Dwarka,Delhi,2022-09-02,3.7
+S0150,Noida,Uttar Pradesh,2022-05-09,4.1
